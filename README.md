@@ -7,7 +7,6 @@ MockForge is a mock HTTP API in one Python file. It uses the standard library on
 Requires Python 3.8 or newer. The examples below were run with Python 3.12. `requirements.txt` records that there are no third-party dependencies.
 
 ## Quick start
-
 From this directory:
 
 ```bash
